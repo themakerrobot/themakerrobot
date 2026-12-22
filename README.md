@@ -18,7 +18,7 @@
 
 ## 왜 THE MAKER인가요
 
-<img src="data/why-ko.png" width="100%" alt="인터넷이 끊겨도 수업은 계속 · 블록에서 파이썬까지 한 흐름 · 로봇이 없어도 오늘 시작 · 교실 전체를 한 번에">
+<img src="data/why-ko.png" width="100%" alt="인터넷이 끊겨도 수업은 계속 · 블록에서 파이썬까지 한 흐름 · 로봇이 없어도 바로 시작 · 따로 써도, 함께 써도">
 
 ## 무엇으로, 무엇을 배우나요
 
@@ -37,8 +37,8 @@
 
 파이보에는 **piBo Maker**, 파이브레인에는 **piBrain Maker**가 들어 있습니다. 같은 와이파이에 연결한 PC 브라우저로 접속해서 씁니다.
 
-- **Tools** — 모터, 센서, 카메라, 마이크를 하나씩 켜 보고 값을 확인하며 로봇의 작동 원리를 익힙니다.
-- **IDE** — 블록 코딩과 파이썬을 지원합니다. 이미지·오디오 재생, 파일 탐색기, 로그 보기가 함께 있습니다.
+- **Tools** (piBo) — 모터, 센서, 카메라, 마이크를 하나씩 켜 보고 값을 확인하며 로봇의 작동 원리를 익힙니다.
+- **IDE** (piBo · piBrain) — 블록 코딩과 파이썬을 지원합니다. 이미지·오디오 재생, 파일 탐색기, 로그 보기가 함께 있습니다.
 
 <p align="center">
   <img src="data/tools1.png" width="32%"> <img src="data/tools2.png" width="32%"> <img src="data/tools3.png" width="32%">
@@ -53,7 +53,7 @@
   <tr>
     <td width="50%" valign="top" align="center">
       <img src="data/sw-pibolab.png" width="100%" alt="Pibo Lab"><br>
-      <a href="https://pibo-lab.themaker.workers.dev/"><b>바로 쓰기</b></a>
+      <a href="https://pibo-lab.themaker.workers.dev/"><b>바로 쓰기</b></a> (로그인 필요)
     </td>
     <td width="50%" valign="top" align="center">
       <img src="data/sw-piboconnect.png" width="100%" alt="Pibo Connect"><br>
@@ -74,6 +74,7 @@
         <li><b>가르치기</b> — 내 사진과 소리로 직접 AI를 가르치기</li>
         <li><b>코딩</b> — 블록과 파이썬으로 AI 부르기</li>
         <li>Intel AI PC의 CPU·GPU·NPU로 실행, 계정·요금 없음</li>
+        <li>최소 사양: Intel Core Ultra(Meteor Lake), RAM 16GB</li>
       </ul>
       <p><a href="https://github.com/themakerrobot/edge-lab/releases/latest"><b>다운로드</b></a> · <a href="https://github.com/themakerrobot/edge-lab/releases">릴리스 노트</a> · <a href="https://github.com/themakerrobot/edge-lab/blob/main/docs/MANUAL.md">가이드</a></p>
     </td>
@@ -154,7 +155,7 @@ OS 설치 이미지와 사용 가이드는 [공유 폴더](https://circulusworks
 
 ### Why THE MAKER
 
-<img src="data/why-en.png" width="100%" alt="Class goes on, even offline · Blocks to Python, one path · Start today, no robot needed · The whole class at once">
+<img src="data/why-en.png" width="100%" alt="Class goes on, even offline · Blocks to Python, one path · Start now, no robot needed · Use one, or use them all">
 
 ### What you need, what you learn
 
@@ -168,8 +169,8 @@ OS 설치 이미지와 사용 가이드는 [공유 폴더](https://circulusworks
 
 piBo comes with **piBo Maker** and piBrain with **piBrain Maker**. Open it from a PC browser on the same Wi-Fi.
 
-- **Tools** — turn on motors, sensors, the camera and the microphone one by one and see how the robot works.
-- **IDE** — block coding and Python, with image and audio playback, a file explorer and logs.
+- **Tools** (piBo) — turn on motors, sensors, the camera and the microphone one by one and see how the robot works.
+- **IDE** (piBo · piBrain) — block coding and Python, with image and audio playback, a file explorer and logs.
 
 <p align="center">
   <img src="data/tools1.png" width="32%"> <img src="data/tools2.png" width="32%"> <img src="data/tools3.png" width="32%">
@@ -184,7 +185,7 @@ Prepare lessons with an on-screen piBo, then run the whole classroom of robots f
   <tr>
     <td width="50%" valign="top" align="center">
       <img src="data/sw-pibolab-en.png" width="100%" alt="Pibo Lab"><br>
-      <a href="https://pibo-lab.themaker.workers.dev/"><b>Open</b></a>
+      <a href="https://pibo-lab.themaker.workers.dev/"><b>Open</b></a> (login required)
     </td>
     <td width="50%" valign="top" align="center">
       <img src="data/sw-piboconnect-en.png" width="100%" alt="Pibo Connect"><br>
@@ -205,6 +206,7 @@ Prepare lessons with an on-screen piBo, then run the whole classroom of robots f
         <li><b>Teach</b> — teach the AI with your own photos and sounds</li>
         <li><b>Code</b> — call the AI from blocks and Python</li>
         <li>Runs on the CPU, GPU and NPU of an Intel AI PC. No account, no fees</li>
+        <li>Minimum: Intel Core Ultra (Meteor Lake), 16GB RAM</li>
       </ul>
       <p><a href="https://github.com/themakerrobot/edge-lab/releases/latest"><b>Download</b></a> · <a href="https://github.com/themakerrobot/edge-lab/releases">Release notes</a> · <a href="https://github.com/themakerrobot/edge-lab/blob/main/docs/MANUAL.md#edge-lab-user-guide">Guide</a></p>
     </td>

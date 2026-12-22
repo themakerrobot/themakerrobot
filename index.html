@@ -111,6 +111,7 @@ ul.dots b{color:var(--ink)}
 .card{display:flex;flex-direction:column;gap:12px}
 .card img{border-radius:22px}
 .links{display:flex;flex-wrap:wrap;gap:8px}
+.hint{align-self:center;font-size:14px;color:var(--ink2)}
 
 /* 제품 행 */
 .feat{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center}
@@ -216,7 +217,7 @@ footer a:hover{text-decoration:underline}
     <div class="why">
       <div class="tile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.8a15 15 0 0 1 4.2-2.6"/><path d="M10.7 5.1A15 15 0 0 1 22 8.8"/><path d="M5 12.6a10 10 0 0 1 5.2-2.8"/><path d="M16.9 11.1a10 10 0 0 1 2.1 1.5"/><circle cx="12" cy="20" r="1"/></svg></div>
         <h3 lang="ko">인터넷이 끊겨도 수업은 계속</h3><h3 lang="en">Class goes on, even offline</h3>
-        <p lang="ko">AI가 교실 PC 안에서 돌아가 사진과 목소리가 밖으로 나가지 않습니다</p><p lang="en">AI runs on the classroom PC, so photos and voices never leave it</p></div>
+        <p lang="ko">AI가 교실 기기 안에서 돌아가 사진과 목소리가 밖으로 나가지 않습니다</p><p lang="en">AI runs on the devices in the classroom, so photos and voices never leave it</p></div>
       <div class="tile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M15 8l-2 4 2 4"/><path d="M19 8l2 4-2 4"/></svg></div>
         <h3 lang="ko">블록에서 파이썬까지 한 흐름</h3><h3 lang="en">Blocks to Python, one path</h3>
         <p lang="ko">블록으로 시작해 같은 화면에서 파이썬으로 넘어갑니다</p><p lang="en">Start with blocks and move to Python on the same screen</p></div>
@@ -259,12 +260,12 @@ footer a:hover{text-decoration:underline}
     <p class="sub-p" lang="ko">로봇 안에 들어 있는 개발 환경입니다. 같은 와이파이에 연결한 PC 브라우저로 접속해서 씁니다.</p>
     <p class="sub-p" lang="en">The development environment built into the robot. Open it from a PC browser on the same Wi-Fi.</p>
     <ul class="dots" lang="ko">
-      <li><b>Tools</b> — 모터, 센서, 카메라, 마이크를 하나씩 켜 보고 값을 확인하며 로봇의 작동 원리를 익힙니다.</li>
-      <li><b>IDE</b> — 블록 코딩과 파이썬을 지원합니다. 이미지·오디오 재생, 파일 탐색기, 로그 보기가 함께 있습니다.</li>
+      <li><b>Tools</b> (piBo) — 모터, 센서, 카메라, 마이크를 하나씩 켜 보고 값을 확인하며 로봇의 작동 원리를 익힙니다.</li>
+      <li><b>IDE</b> (piBo · piBrain) — 블록 코딩과 파이썬을 지원합니다. 이미지·오디오 재생, 파일 탐색기, 로그 보기가 함께 있습니다.</li>
     </ul>
     <ul class="dots" lang="en">
-      <li><b>Tools</b> — turn on motors, sensors, the camera and the microphone one by one and see how the robot works.</li>
-      <li><b>IDE</b> — block coding and Python, with image and audio playback, a file explorer and logs.</li>
+      <li><b>Tools</b> (piBo) — turn on motors, sensors, the camera and the microphone one by one and see how the robot works.</li>
+      <li><b>IDE</b> (piBo · piBrain) — block coding and Python, with image and audio playback, a file explorer and logs.</li>
     </ul>
     <div class="shots">
       <img src="data/tools1.png" alt="Tools" loading="lazy"><img src="data/tools2.png" alt="Tools" loading="lazy"><img src="data/tools3.png" alt="Tools" loading="lazy">
@@ -277,7 +278,7 @@ footer a:hover{text-decoration:underline}
     <div class="pair">
       <div class="card">
         <img lang="ko" src="data/sw-pibolab.png" alt="Pibo Lab" loading="lazy"><img lang="en" src="data/sw-pibolab-en.png" alt="Pibo Lab" loading="lazy">
-        <div class="links"><a class="btn pri sm" href="https://pibo-lab.themaker.workers.dev/"><span lang="ko">바로 쓰기</span><span lang="en">Open</span></a></div>
+        <div class="links"><a class="btn pri sm" href="https://pibo-lab.themaker.workers.dev/"><span lang="ko">바로 쓰기</span><span lang="en">Open</span></a><span class="hint" lang="ko">계정 로그인이 필요합니다</span><span class="hint" lang="en">Account login required</span></div>
       </div>
       <div class="card">
         <img lang="ko" src="data/sw-piboconnect.png" alt="Pibo Connect" loading="lazy"><img lang="en" src="data/sw-piboconnect-en.png" alt="Pibo Connect" loading="lazy">
@@ -295,8 +296,8 @@ footer a:hover{text-decoration:underline}
   <div class="wrap">
     <div class="head">
       <div class="kicker">AI Education Software</div>
-      <h2 class="t" lang="ko">로봇이 없어도, 인터넷이 없어도 배우는 AI</h2>
-      <h2 class="t" lang="en">Learn AI without a robot, even without the internet</h2>
+      <h2 class="t" lang="ko">로봇이 없어도 배우는 AI</h2>
+      <h2 class="t" lang="en">Learn AI without a robot</h2>
     </div>
 
     <div class="feat">
@@ -307,8 +308,8 @@ footer a:hover{text-decoration:underline}
         <div class="tl" lang="ko">노트북 한 대로 하는 AI 수업</div><div class="tl" lang="en">An AI class on one laptop</div>
         <p class="d" lang="ko">설치하고 나면 <b>인터넷 없이</b> 교실 노트북 안에서 모든 AI가 돌아갑니다.</p>
         <p class="d" lang="en">Once installed, every AI runs inside the classroom laptop — <b>no internet needed</b>.</p>
-        <ul class="dots" lang="ko"><li><b>체험하기</b> — 얼굴·자세·손·사물·글자 등 AI 16가지</li><li><b>가르치기</b> — 내 사진과 소리로 직접 AI를 가르치기</li><li><b>코딩</b> — 블록과 파이썬으로 AI 부르기</li><li>Intel AI PC의 CPU·GPU·NPU로 실행, 계정·요금 없음</li></ul>
-        <ul class="dots" lang="en"><li><b>Try</b> — 16 kinds of AI: faces, poses, hands, objects, text and more</li><li><b>Teach</b> — teach the AI with your own photos and sounds</li><li><b>Code</b> — call the AI from blocks and Python</li><li>Runs on the CPU, GPU and NPU of an Intel AI PC. No account, no fees</li></ul>
+        <ul class="dots" lang="ko"><li><b>체험하기</b> — 얼굴·자세·손·사물·글자 등 AI 16가지</li><li><b>가르치기</b> — 내 사진과 소리로 직접 AI를 가르치기</li><li><b>코딩</b> — 블록과 파이썬으로 AI 부르기</li><li>Intel AI PC의 CPU·GPU·NPU로 실행, 계정·요금 없음</li><li>최소 사양: Intel Core Ultra(Meteor Lake), RAM 16GB</li></ul>
+        <ul class="dots" lang="en"><li><b>Try</b> — 16 kinds of AI: faces, poses, hands, objects, text and more</li><li><b>Teach</b> — teach the AI with your own photos and sounds</li><li><b>Code</b> — call the AI from blocks and Python</li><li>Runs on the CPU, GPU and NPU of an Intel AI PC. No account, no fees</li><li>Minimum: Intel Core Ultra (Meteor Lake), 16GB RAM</li></ul>
         <div class="links">
           <a class="btn pri sm" href="https://github.com/themakerrobot/edge-lab/releases/latest"><span lang="ko">다운로드</span><span lang="en">Download</span></a>
           <a class="btn sec sm" href="https://github.com/themakerrobot/edge-lab/releases"><span lang="ko">릴리스 노트</span><span lang="en">Release notes</span></a>
@@ -400,7 +401,7 @@ footer a:hover{text-decoration:underline}
 
 <footer>
   <div class="wrap">
-    <b>THE MAKER</b><span>by Circulus</span>
+    <b>THE MAKER</b><span>by Circulus Inc.</span>
     <a href="https://docs.google.com/forms/d/e/1FAIpQLSdU2oCmdhZ0bHcyK7MYdUHiultM6w9UE3cIt_KLppp-9Ug-ag/viewform"><span lang="ko">도입 문의</span><span lang="en">Request a demo</span></a>
     <a href="mailto:info@circul.us">info@circul.us</a>
     <a href="http://pibo.circul.us">pibo.circul.us</a>
